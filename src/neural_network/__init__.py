@@ -1,0 +1,2 @@
+"""Educational neural-network implementations."""
+
