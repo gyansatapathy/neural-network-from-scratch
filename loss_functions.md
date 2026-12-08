@@ -4,15 +4,7 @@
 
 A loss function measures how wrong a model's prediction is compared with the actual answer.
 
-The training objective is to minimise this loss by adjusting the neural network's weights and biases.
-
-### Loss vs Optimiser
-
-| Component | Responsibility |
-|---|---|
-| Loss function | Measures prediction error |
-| Optimiser | Adjusts weights and biases to reduce loss |
-| Gradient descent | An optimisation algorithm used to update parameters |
+A lower loss means the predictions are closer to the actual values (for the loss functions covered here).
 
 ---
 
@@ -34,7 +26,7 @@ Where:
 
 ### Example
 
-Actual values: [100, 200]
+Actual values: [100, 200]  
 Predicted values: [90, 180]
 
 | House | Actual | Predicted | Squared error |
@@ -46,9 +38,9 @@ MSE = (100 + 400) / 2 = **250**
 
 ### Why square the errors?
 
-1. Avoids cancellation: positive and negative errors cannot cancel each other.
-2. Penalises large errors: an error of 10 becomes 100; an error of 20 becomes 400.
-3. Useful mathematically: squared error is differentiable, making it suitable for gradient-based optimisation.
+1. **Avoids cancellation:** positive and negative errors cannot cancel each other.
+2. **Penalises large errors:** an error of 10 becomes 100; an error of 20 becomes 400.
+3. **Useful mathematical property:** squared error is a smooth, differentiable function.
 
 ### Why divide by n?
 
@@ -180,22 +172,23 @@ This prevents logarithms of zero.
 - BCE is commonly used for binary classification.
 - MSE squares errors, penalising larger errors more heavily.
 - BCE penalises incorrect probability predictions, especially confident mistakes.
-- The optimiser uses loss and gradients to update model weights.
-- Training generally aims to minimise loss.
+- Probability clipping helps avoid numerical problems when calculating BCE.
 
 ---
 
 ## 7. Learning Progress
 
-**Completed conceptually:**
+**Covered:**
 - Understanding loss functions
 - Mean Squared Error
 - Binary Cross-Entropy
 - MSE vs BCE
 - Probability clipping
 
-**Pending practical implementation:**
-- Implement MSE using NumPy
-- Implement BCE using NumPy
-- Test correct and incorrect predictions
-- Understand the implementation before moving to derivatives and the chain rule
+**Implementation:**
+- MSE implemented using NumPy
+- BCE implemented using NumPy
+- Implementations reviewed
+
+**Recommended follow-up:**
+- Add automated tests for edge cases, including BCE predictions of exactly 0 and 1.
