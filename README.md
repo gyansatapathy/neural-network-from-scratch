@@ -24,10 +24,11 @@ We will build a neural network gradually using Python and NumPy.
 - Implemented and compared ReLU, sigmoid, and tanh activation functions.
 - Implemented mean squared error.
 - Implemented binary cross-entropy for binary probabilities.
+- Implemented gradient-descent parameter updates with given gradients.
 
 ### Current milestone
 
-Phase 1, Chapter 5 is complete. Next: learn gradient descent and parameter updates.
+Phase 1, Chapter 6 is complete. Next: learn derivatives and the chain rule.
 
 ## Setup
 
